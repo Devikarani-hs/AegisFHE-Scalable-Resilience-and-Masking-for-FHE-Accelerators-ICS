@@ -1,0 +1,5 @@
+Kernel,LUTs,FFs,DSPs,Fmax_MHz,Dyn_mW,Noiseless_t,Noisy_t,Verdict
+F1 Arith Baseline,708,560,3,83.09,5.0,220.83,123.21,FAIL
+F1 DOM-Masked + Trust,3291,1385,26,72.44,30.0,1.90,2.72,PASS (<4.5)
+CL Arith Baseline,14259,3882,12,88.80,20.0,120.87,97.37,FAIL
+CL DOM-Masked + Trust,32626,8525,101,68.70,80.0,0.36,2.17,PASS (<4.5)

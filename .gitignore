@@ -1,0 +1,12 @@
+# Vivado / xsim build artifacts
+xsim.dir/
+*.dcp
+*.saif
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+.Xil/
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+=== POST-ROUTE NETLIST PRESERVATION AUDIT: f1_masked_secure_top ===
+DOM multiplier instances found : 2
+  - u_dom_mul
+  - u_sh_dom_mul
+Barrier FF primitives (r_p00..r_p11) : 440
+Cells with DONT_TOUCH preserved      : 148
+Shadow/DMR primitive cells preserved : 1645
+  *r_p00* FFs preserved: 68
+  *r_p01* FFs preserved: 131
+  *r_p10* FFs preserved: 173
+  *r_p11* FFs preserved: 68

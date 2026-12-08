@@ -1,0 +1,9 @@
+Config,Type,ADD_cyc,MUL_cyc,NTT_cyc,INTT_cyc,AUTO_cyc,E2E_cyc
+f1_baseline,FULL,65,65,82,82,50,229
+f1_secure_top,FULL,65,65,82,82,50,229
+cl_baseline,FULL,13,13,66,66,34,145
+cl_secure_top,FULL,13,13,66,66,34,145
+f1_arith_base,ARITH,65,65,0,0,0,65
+f1_dom_secure,ARITH,81,81,0,0,0,81
+cl_arith_base,ARITH,13,13,0,0,0,13
+cl_dom_secure,ARITH,17,17,0,0,0,17

@@ -1,0 +1,8 @@
+ID,Fault_Class,F1_Det,F1_Attest,CL_Det,CL_Attest
+0,FSM Illegal State Jump,200/200 (100%),200/200,200/200 (100%),200/200
+1,Canonical Z_q Overflow (>= 12289),200/200 (100%),200/200,200/200 (100%),200/200
+2,Stealthy In-Range Math/DMR (< 12289),200/200 (100%),200/200,200/200 (100%),200/200
+3,Spurious Write-Enable Glitch (IDLE),200/200 (100%),200/200,200/200 (100%),200/200
+4,Dual-Rail Gate Stuck-at-1 (wr_en_p),200/200 (100%),Blocked,200/200 (100%),Blocked
+-,"TOTAL FAULT COVERAGE (1,000 Trials)",1000/1000 (100%),---,1000/1000 (100%),---
+-,Benign False-Isolate Rate (500 Cycles),0/500 (0.0%),---,0/500 (0.0%),---
